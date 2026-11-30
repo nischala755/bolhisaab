@@ -2,7 +2,7 @@
 
 A voice-first wage diary for daily wage workers in India. It records confirmed shifts and payments, calculates the running balance, and creates a shareable payday statement. It runs locally without a login, API key, database, or paid service.
 
-**Live prototype:** https://bolhisaab-nischala.congenialcup16.chatgpt.site
+**Live prototype on Render:** https://bolhisaab.onrender.com
 
 ## Start in one command
 
@@ -12,7 +12,7 @@ docker build -t bolhisaab . && docker run --rm -p 8080:8080 bolhisaab
 
 Open http://localhost:8080. The required `docker-compose.yml` also starts it with `docker compose up --build` and exposes port 8080.
 
-The same static `public/` directory can be deployed on Vercel using `vercel --prod --yes`; `vercel.json` sets its output directory. The current public live link is hosted on ChatGPT Sites. Hosting is optional for judging, while Docker remains the required startup path.
+The live prototype is a Render Static Site built from this repository's `main` branch. Its build command is `echo "Static site; no build required"` and its publish directory is `public`. Hosting is optional for judging, while Docker remains the required startup path.
 
 For local development: `npm start`. For tests: `npm test`.
 
