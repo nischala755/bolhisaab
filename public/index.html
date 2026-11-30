@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#113e39">
+<title>BolHisaab — Speak. Save. Settle.</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+<span class="mark">भ</span>
+<div>
+<strong>BolHisaab</strong>
+<small>Speak. Save. Settle.</small>
+</div>
+</div>
+<div class="header-right">
+<span class="badge">VOICE-FIRST WAGE DIARY</span>
+<button id="languageBtn" class="ghost">हिंदी / English</button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div>
+<p class="eyebrow">YOUR WORK, YOUR RECORD</p>
+<h1>Every shift counts.<br>
+<em>Every rupee, remembered.</em>
+</h1>
+<p class="intro">Record work and payments by speaking naturally. Check your balance and share a clear payday summary.</p>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="wave">▂ ▅ ▇ ▃ ▆ ▂ ▇ ▄ ▂</div>
+<span>“Aaj kaam kiya, saat sau rupaye.”</span>
+</div>
+</section>
+<section class="dashboard" aria-label="Wage totals">
+<div class="total earned">
+<span>EARNED</span>
+<strong id="earned">₹0</strong>
+<small>From confirmed shifts</small>
+</div>
+<div class="total paid">
+<span>RECEIVED</span>
+<strong id="received">₹0</strong>
+<small>Payments and advances</small>
+</div>
+<div class="total owed">
+<span>STILL OWED</span>
+<strong id="owed">₹0</strong>
+<small>Your running balance</small>
+</div>
+</section>
+<div class="layout">
+<section class="panel recorder">
+<div class="panel-title">
+<div>
+<p class="eyebrow">CAPTURE AN ENTRY</p>
+<h2>Tell us what happened</h2>
+</div>
+<span class="step">01 / 03</span>
+</div>
+<p class="muted">Speak in Hindi, English, or a mix. You can review every detail before saving.</p>
+<button id="micBtn" class="mic" aria-label="Start voice recording">
+<span class="mic-symbol">🎙</span>
+<span id="micLabel">Tap to speak</span>
+</button>
+<div class="status" id="status" role="status">Ready when you are</div>
+<label for="utterance">Or type what you would say</label>
+<div class="input-row">
+<input id="utterance" placeholder="e.g. Aaj kaam kiya, saat sau rupaye" autocomplete="off">
+<button id="interpretBtn" class="primary">Review →</button>
+</div>
+<div class="examples">
+<span>TRY A PHRASE</span>
+<button data-phrase="Aaj kaam kiya, saat sau rupaye">Shift: ₹700</button>
+<button data-phrase="Do sau advance mila">Advance: ₹200</button>
+<button data-phrase="Mera kitna paisa baaki hai?">Ask balance</button>
+</div>
+<div id="review" class="review hidden" aria-live="polite">
+<h3>Check before saving</h3>
+<p id="reviewMessage">
+</p>
+<div id="reviewFields" class="review-fields">
+</div>
+<div class="actions">
+<button id="saveBtn" class="primary">Confirm & save</button>
+<button id="cancelBtn" class="secondary">Cancel</button>
+</div>
+</div>
+</section>
+<section class="panel history">
+<div class="panel-title">
+<div>
+<p class="eyebrow">YOUR LEDGER</p>
+<h2>Confirmed entries</h2>
+</div>
+<span class="step">02 / 03</span>
+</div>
+<p class="muted">Only entries you confirm change your totals.</p>
+<div id="entries" class="entries">
+</div>
+<button id="demoBtn" class="text-button">Load sample entries</button>
+<button id="clearBtn" class="text-button danger">Clear all entries</button>
+</section>
+</div>
+<section class="panel summary">
+<div class="panel-title">
+<div>
+<p class="eyebrow">PAYDAY READY</p>
+<h2>Share a clear summary</h2>
+</div>
+<span class="step">03 / 03</span>
+</div>
+<div class="summary-grid">
+<div>
+<p class="muted">Choose the dates, review the totals, and share your personal record when it’s time to settle.</p>
+<div class="dates">
+<label>From<input id="fromDate" type="date">
+</label>
+<label>To<input id="toDate" type="date">
+</label>
+</div>
+<button id="summaryBtn" class="primary">Generate summary →</button>
+</div>
+<div class="statement-wrap">
+<pre id="statement">Your payday statement will appear here.</pre>
+<button id="copyBtn" class="secondary" disabled>Copy summary</button>
+<button id="shareBtn" class="secondary" disabled>Share</button>
+</div>
+</div>
+</section>
+<footer>Private by default · Stored on this device · This is your own record, not employer verification.</footer>
+</main>
+<script type="module" src="/app.js">
+</script>
+</body>
+</html>
