@@ -1,13 +1,13 @@
-# BolHisaab demo — under 3 minutes
+# BolHisaab demo — 70 seconds
 
-**0:00–0:20 — Problem.** “A daily wage worker often agrees on shifts and advances aloud. At payday, those details can be difficult to reconstruct. BolHisaab turns a spoken sentence into a confirmed personal record.” Show the home screen.
+The 70-second MP4 is captioned and shows the working journey. Upload it to YouTube as public or unlisted. Keep the upload under the three-minute limit.
 
-**0:20–1:00 — Capture work.** Tap **Shift: ₹700** or speak “Aaj kaam kiya, saat sau rupaye.” Show the review fields and explicitly confirm. Explain that nothing changes until the worker confirms. Show Earned ₹700 and Still owed ₹700.
+| Time | On screen | Message |
+| --- | --- | --- |
+| 0:00–0:07 | Home screen | BolHisaab is a voice-first wage diary. |
+| 0:07–0:21 | Hindi phrase and review | A worker can describe a shift naturally; every amount is read back and confirmed. |
+| 0:21–0:42 | Saved shift, advance, balance | ₹700 earned minus ₹200 received leaves ₹500 owed. |
+| 0:42–0:56 | Balance question and correction | Ask for the balance, then correct a misheard payment. |
+| 0:56–1:10 | Payday statement | Share a plain-language record with dates and totals. |
 
-**1:00–1:35 — Capture payment.** Tap **Advance: ₹200** or speak “Do sau advance mila.” Confirm. Show Received ₹200 and Still owed ₹500. Edit the entry to ₹300, save, and show the revised balance of ₹400.
-
-**1:35–2:05 — Ask and share.** Tap **Ask balance**. Show the spoken/text answer. Generate a payday summary, then click Copy or Share.
-
-**2:05–2:40 — Trust and deployment.** Say: “Mixed-language phrases work for the core demo. If an amount is unclear, the app asks for correction and never auto-saves. Entries are local to this device. The repo runs with one Docker command and needs no secret keys.”
-
-**Recording tip:** Use a supported browser on localhost or HTTPS for microphone capture. If microphone permission or recognition fails, use the typed/sample phrase path; it exercises the same review and ledger flow. Keep the actual recorded video at or below 3:00 and upload it as public or unlisted.
+The video uses the typed transcript path so it remains reproducible without microphone permission. The same review and ledger flow is used after browser speech recognition. This prototype has browser-dependent speech support and always offers typed input.
